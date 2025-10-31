@@ -1,0 +1,70 @@
+body {
+  background: #0f172a;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+.title {
+  color: #00eaff;
+  margin-bottom: 30px;
+}
+
+.table-container {
+  overflow-x: auto;
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 234, 255, 0.2);
+}
+
+table {
+  border-collapse: collapse;
+  margin: auto;
+}
+
+td {
+  width: 70px;
+  height: 70px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  transition: 0.3s;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+td small {
+  display: block;
+  font-size: 10px;
+  font-weight: normal;
+  color: #f1f5f9;
+}
+
+td:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px #00eaff;
+}
+
+/* Color Groups */
+.nonmetal { background: #10b981; }
+.alkali { background: #ef4444; }
+.alkaline { background: #f97316; }
+.transition { background: #3b82f6; }
+.post-transition { background: #8b5cf6; }
+.metalloid { background: #14b8a6; }
+.halogen { background: #facc15; color: black; }
+.noble-gas { background: #e879f9; }
+.lanthanoid { background: #22c55e; }
+.actinoid { background: #dc2626; }
+
+@media (max-width: 768px) {
+  td {
+    width: 50px;
+    height: 50px;
+    font-size: 12px;
+  }
+  td small {
+    font-size: 8px;
+  }
+}
